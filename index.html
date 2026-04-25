@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yiding Yu - Academic Profile</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    },
+                    colors: {
+                        primary: '#0F172A', // 更深的藏青色，提升高级感
+                        secondary: '#2563EB', // 亮蓝色
+                        pop: '#F43F5E', // 高饱和度玫红
+                        electric: '#06B6D4', // 高饱和度亮青色
+                        grayLight: '#F3F4F6',
+                        textMain: '#374151',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; color: #374151; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Merriweather', serif; color: #0F172A; }
+        .nav-link { transition: color 0.3s, border-bottom 0.3s; }
+        .nav-link:hover { color: #2563EB; border-color: #2563EB; }
+        .section-header::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(90deg, #2563EB, #F43F5E); /* 高饱和渐变下划线 */
+            margin-top: 10px;
+            border-radius: 2px;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -5px;
+            top: 6px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #F43F5E; /* 高饱和点 */
+            box-shadow: 0 0 0 3px rgba(244, 63, 94, 0.15); /* 增加微光晕 */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 flex flex-col min-h-screen">
+
+    <!-- Top Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="font-serif font-bold text-xl text-primary">Dr. Yiding Yu</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6 text-sm font-medium text-gray-500">
+                    <a href="#about" class="nav-link hover:text-primary border-b-2 border-transparent">About</a>
+                    <a href="#research" class="nav-link hover:text-primary border-b-2 border-transparent">Research</a>
+                    <a href="#education" class="nav-link hover:text-primary border-b-2 border-transparent">Background</a>
+                    <a href="#projects" class="nav-link hover:text-primary border-b-2 border-transparent">Projects</a>
+                    <a href="#publications" class="nav-link hover:text-primary border-b-2 border-transparent">Publications</a>
+                    <a href="#awards" class="nav-link hover:text-primary border-b-2 border-transparent">Awards & Patents</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full flex flex-col md:flex-row gap-10">
+        
+        <!-- Left Sidebar / Profile -->
+        <aside class="w-full md:w-1/3 lg:w-1/4 flex-shrink-0">
+            <div class="bg-white rounded-xl shadow-md p-6 sticky top-24 border border-gray-100 relative overflow-hidden">
+                <!-- 顶部高级感高饱和渐变细条 -->
+                <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-secondary via-fuchsia-500 to-pop"></div>
+                
+                <div class="flex justify-center mb-6 mt-2">
+                    <!-- Placeholder for profile picture -->
+                    <div class="w-40 h-40 bg-gray-50 rounded-full flex items-center justify-center overflow-hidden border-4 border-white shadow-lg ring-1 ring-gray-100">
+                        <i class="fa-solid fa-user-graduate text-5xl text-secondary opacity-80"></i>
+                    </div>
+                </div>
+                <div class="text-center mb-6">
+                    <h1 class="text-2xl font-bold mb-1">Yiding Yu (于一丁)</h1>
+                    <p class="text-secondary font-medium text-sm">Associate Researcher / Ph.D. Supervisor</p>
+                    <p class="text-gray-500 text-sm mt-1">Department of Food Quality and Safety</p>
+                </div>
+
+                <div class="space-y-4 text-sm text-gray-600">
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-envelope text-primary mt-1 w-5 text-center"></i>
+                        <a href="mailto:yuyiding@hainanu.edu.cn" class="hover:text-primary hover:underline break-all">yuyiding@hainanu.edu.cn</a>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-building-columns text-primary mt-1 w-5 text-center"></i>
+                        <span>School of Food Science and Engineering,<br>Hainan University</span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-location-dot text-primary mt-1 w-5 text-center"></i>
+                        <span>58 Renmin Avenue, Haikou 570228, Hainan, P.R. China</span>
+                    </div>
+                </div>
+
+                <div class="mt-8 pt-6 border-t border-gray-100">
+                    <h3 class="text-xs font-bold text-gray-400 uppercase tracking-wider mb-3">Recruitment</h3>
+                    <p class="text-sm text-gray-600">
+                        Currently supervising 1 Ph.D. student and 3 Master's students. Outstanding students are welcome to join our research group!
+                    </p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Right Content Area -->
+        <div class="w-full md:w-2/3 lg:w-3/4 space-y-12">
+
+            <!-- Biography Section -->
+            <section id="about" class="bg-white rounded-xl shadow-sm p-8 border border-gray-100">
+                <h2 class="text-2xl font-bold mb-6 section-header">Biography</h2>
+                <div class="prose max-w-none text-gray-600 leading-relaxed space-y-4">
+                    <p>
+                        Dr. Yiding Yu is an Associate Researcher and Doctoral Supervisor at the School of Food Science and Engineering, Hainan University. She earned her Ph.D. in Food Science and Engineering from Jilin University.
+                    </p>
+                    <p>
+                        She serves as a member of the 2nd Youth Working Committee of the Chinese Society of Animal Products Processing, Deputy Secretary-General of the Asian Egg Association, and a Patriotic Health Expert of Hainan Province. She is recognized as a Category D Talent in the Hainan Free Trade Port.
+                    </p>
+                    <p>
+                        As a Principal Investigator (PI), Dr. Yu has led and is currently leading multiple research grants, including one General Program and one Youth Program funded by the National Natural Science Foundation of China (NSFC).
+                    </p>
+                </div>
+            </section>
+
+            <!-- Research Interests -->
+            <section id="research" class="bg-white rounded-xl shadow-sm p-8 border border-gray-100">
+                <h2 class="text-2xl font-bold mb-6 section-header">Research Interests</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="flex items-start gap-4 p-4 bg-blue-50 rounded-lg text-primary border border-blue-100">
+                        <i class="fa-solid fa-flask text-2xl mt-1"></i>
+                        <p class="font-medium text-sm md:text-base">
+                            Egg deep processing, bioactive peptide discovery, and stabilized delivery systems.
+                        </p>
+                    </div>
+                    <div class="flex items-start gap-4 p-4 bg-blue-50 rounded-lg text-primary border border-blue-100">
+                        <i class="fa-solid fa-microscope text-2xl mt-1"></i>
+                        <p class="font-medium text-sm md:text-base">
+                            Health utility evaluation of food-derived bioactive peptides and their structure-activity relationship analysis.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience & Education -->
+            <section id="education" class="bg-white rounded-xl shadow-sm p-8 border border-gray-100">
+                <h2 class="text-2xl font-bold mb-6 section-header">Education & Work Experience</h2>
+                
+                <h3 class="text-xl font-bold mb-4 mt-6 text-gray-800"><i class="fa-solid fa-briefcase text-primary mr-2"></i> Work Experience</h3>
+                <div class="relative border-l-2 border-gray-200 ml-3 pl-6 space-y-6">
+                    <div class="timeline-item relative">
+                        <span class="text-xs font-bold text-primary bg-blue-50 px-2 py-1 rounded">2024.07 – Present</span>
+                        <h4 class="font-bold text-gray-800 mt-2">Associate Researcher</h4>
+                        <p class="text-gray-600 text-sm">School of Food Science and Engineering, Hainan University</p>
+                    </div>
+                    <div class="timeline-item relative">
+                        <span class="text-xs font-bold text-primary bg-blue-50 px-2 py-1 rounded">2020.07 – 2024.06</span>
+                        <h4 class="font-bold text-gray-800 mt-2">Postdoc / Assistant Researcher</h4>
+                        <p class="text-gray-600 text-sm">Jilin University</p>
+                    </div>
+                </div>
+
+                <h3 class="text-xl font-bold mb-4 mt-10 text-gray-800"><i class="fa-solid fa-graduation-cap text-primary mr-2"></i> Education Background</h3>
+                <div class="relative border-l-2 border-gray-200 ml-3 pl-6 space-y-6">
+                    <div class="timeline-item relative">
+                        <span class="text-xs font-bold text-primary bg-blue-50 px-2 py-1 rounded">2016.09 – 2019.06</span>
+                        <h4 class="font-bold text-gray-800 mt-2">Ph.D. in Food Science and Engineering</h4>
+                        <p class="text-gray-600 text-sm">Jilin University</p>
+                    </div>
+                    <div class="timeline-item relative">
+                        <span class="text-xs font-bold text-primary bg-blue-50 px-2 py-1 rounded">2012.09 – 2015.06</span>
+                        <h4 class="font-bold text-gray-800 mt-2">M.S. in Food Science</h4>
+                        <p class="text-gray-600 text-sm">Jilin University</p>
+                    </div>
+                    <div class="timeline-item relative">
+                        <span class="text-xs font-bold text-primary bg-blue-50 px-2 py-1 rounded">2008.09 – 2012.06</span>
+                        <h4 class="font-bold text-gray-800 mt-2">B.S. in Food Science and Engineering (Functional Foods)</h4>
+                        <p class="text-gray-600 text-sm">Jilin University</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Research Projects -->
+            <section id="projects" class="bg-white rounded-xl shadow-sm p-8 border border-gray-100">
+                <h2 class="text-2xl font-bold mb-6 section-header">Selected Research Grants</h2>
+                <ul class="space-y-4">
+                    <li class="p-4 bg-gray-50 rounded-lg border border-gray-100 hover:shadow-md transition-shadow">
+                        <h4 class="font-bold text-gray-800 mb-2">National Natural Science Foundation of China (General Program)</h4>
+                        <p class="text-sm text-gray-600 mb-2">Study on the endocytosis mechanism of egg white peptide assemblies mediated by cell membrane phase separation. <span class="text-gray-400 font-mono text-xs">(Grant No. 22578088)</span></p>
+                        <div class="flex items-center justify-between text-xs font-medium">
+                            <span class="bg-blue-50 text-secondary border border-blue-100 px-2 py-1 rounded">Role: PI (Ongoing)</span>
+                            <span class="text-gray-500">2026.01 – 2029.12</span>
+                        </div>
+                    </li>
+                    <li class="p-4 bg-gray-50 rounded-lg border border-gray-100 hover:shadow-md transition-shadow">
+                        <h4 class="font-bold text-gray-800 mb-2">National Natural Science Foundation of China (Youth Fund)</h4>
+                        <p class="text-sm text-gray-600 mb-2">Construction of egg white peptide amphiphilic delivery carriers and their interaction mechanism with the intestinal mucus layer. <span class="text-gray-400 font-mono text-xs">(Grant No. 32302119)</span></p>
+                        <div class="flex items-center justify-between text-xs font-medium">
+                            <span class="bg-blue-50 text-secondary border border-blue-100 px-2 py-1 rounded">Role: PI (Ongoing)</span>
+                            <span class="text-gray-500">2024.01 – 2026.12</span>
+                        </div>
+                    </li>
+                    <li class="p-4 bg-gray-50 rounded-lg border border-gray-100 hover:shadow-md transition-shadow">
+                        <h4 class="font-bold text-gray-800 mb-2">Hainan University Research Startup Fund</h4>
+                        <p class="text-sm text-gray-600 mb-2">Research Startup Fund for new faculty members.</p>
+                        <div class="flex items-center justify-between text-xs font-medium">
+                            <span class="bg-blue-50 text-secondary border border-blue-100 px-2 py-1 rounded">Role: PI (Ongoing)</span>
+                            <span class="text-gray-500">2024.07 – 2029.07</span>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Publications -->
+            <section id="publications" class="bg-white rounded-xl shadow-sm p-8 border border-gray-100">
+                <h2 class="text-2xl font-bold mb-6 section-header">Selected Publications</h2>
+                <div class="space-y-5 text-gray-700 text-sm">
+                    <!-- Publication 1 -->
+                    <div class="flex gap-3">
+                        <span class="font-bold text-gray-400">[1]</span>
+                        <div>
+                            <span class="font-semibold text-gray-900">Y. D. Yu</span>, J. H. Song, J. Jiang, S. Y. Lin. 
+                            <a href="#" class="text-primary hover:text-secondary hover:underline transition-colors font-medium block mt-1 mb-1">Analysis of the mechanism of quality deterioration of egg yolk powder during storage from a multi-dimensional perspective.</a>
+                            <span class="italic text-gray-600">Food Chemistry</span>, 2025, 495. <span class="text-xs bg-rose-50 text-pop border border-rose-100 px-1.5 py-0.5 rounded ml-1 font-medium">First author</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Publication 2 -->
+                    <div class="flex gap-3">
+                        <span class="font-bold text-gray-400">[2]</span>
+                        <div>
+                            <span class="font-semibold text-gray-900">Y. D. Yu</span>, S. T. Ma, Y. X. Han, S. Zhang, M. Yang, Z. Y. Du, Z. P. Yu, C. M. Liu. 
+                            <a href="#" class="text-primary hover:text-secondary hover:underline transition-colors font-medium block mt-1 mb-1">A novel antioxidant peptide from soybean meal alleviates H2O2-induced oxidative damage via the Keap1-Nrf2-HO-1 pathway.</a>
+                            <span class="italic text-gray-600">Food Research International</span>, 2025, 206. <span class="text-xs bg-rose-50 text-pop border border-rose-100 px-1.5 py-0.5 rounded ml-1 font-medium">First author</span>
+                        </div>
+                    </div>
+
+                    <!-- Publication 3 -->
+                    <div class="flex gap-3">
+                        <span class="font-bold text-gray-400">[3]</span>
+                        <div>
+                            <span class="font-semibold text-gray-900">Y. D. Yu</span>, S. L. Li, W. Y. Wang, S. H. Yong, Z. P. Yu, Z. Y. Du. 
+                            <a href="#" class="text-primary hover:text-secondary hover:underline transition-colors font-medium block mt-1 mb-1">Assembly complexes of egg yolk low-density lipoprotein and polysaccharide stabilized high internal phase Pickering emulsions: Insights into the stabilization mechanism via fluid-fluid interaction between water and oil phases.</a>
+                            <span class="italic text-gray-600">International Journal of Biological Macromolecules</span>, 2025, 305. <span class="text-xs bg-rose-50 text-pop border border-rose-100 px-1.5 py-0.5 rounded ml-1 font-medium">First author</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Publication 4 -->
+                    <div class="flex gap-3">
+                        <span class="font-bold text-gray-400">[4]</span>
+                        <div>
+                            Y. X. Cao, L. Y. Z. Yan, D. Liu, Q. Zhang, W. Z. Zhao, L. Yuan, <span class="font-semibold text-gray-900">Y. D. Yu</span>, Z. P. Yu. 
+                            <a href="#" class="text-primary hover:text-secondary hover:underline transition-colors font-medium block mt-1 mb-1">Identification of novel saltiness/saltiness enhancing peptides in egg proteins: Molecular docking, action mechanism and activity validation.</a>
+                            <span class="italic text-gray-600">Food Chemistry-X</span>, 2025, 26. <span class="text-xs bg-indigo-50 text-indigo-600 border border-indigo-100 px-1.5 py-0.5 rounded ml-1 font-medium">First Corresponding Author</span>
+                        </div>
+                    </div>
+
+                    <!-- Publication 5 -->
+                    <div class="flex gap-3">
+                        <span class="font-bold text-gray-400">[5]</span>
+                        <div>
+                            T. Zhang, M. H. Fu, T. Yu, F. Jiang, S. W. Lyu, Q. Yang, Z. Y. Du, X. T. Liu, J. B. Liu, <span class="font-semibold text-gray-900">Y. D. Yu</span>. 
+                            <a href="#" class="text-primary hover:text-secondary hover:underline transition-colors font-medium block mt-1 mb-1">Molecular Interactions Between Egg White Peptides and Giant Unilamellar Vesicle Membranes: Effect of Peptide Localization on Membrane Fluidity.</a>
+                            <span class="italic text-gray-600">Journal of Agricultural and Food Chemistry</span>, 2024, 72(16): 9128-9138. <span class="text-xs bg-cyan-50 text-electric border border-cyan-100 px-1.5 py-0.5 rounded ml-1 font-medium">Sole Corresponding Author</span>
+                        </div>
+                    </div>
+
+                    <!-- Publication 6 -->
+                    <div class="flex gap-3">
+                        <span class="font-bold text-gray-400">[6]</span>
+                        <div>
+                            T. Zhang, Y. H. Tang, H. F. Ge, D. J. Zhang, T. Li, D. K. Cheng, J. B. Liu, <span class="font-semibold text-gray-900">Y. D. Yu</span>. 
+                            <a href="#" class="text-primary hover:text-secondary hover:underline transition-colors font-medium block mt-1 mb-1">Storage impact on egg white powder's physical and functional properties.</a>
+                            <span class="italic text-gray-600">Journal of the Science of Food and Agriculture</span>, 2023, 103(8): 3799-3811. <span class="text-xs bg-cyan-50 text-electric border border-cyan-100 px-1.5 py-0.5 rounded ml-1 font-medium">Sole Corresponding Author</span>
+                        </div>
+                    </div>
+
+                    <!-- Publication 7 -->
+                    <div class="flex gap-3">
+                        <span class="font-bold text-gray-400">[7]</span>
+                        <div>
+                            Q. Yang, T. Li, S. W. Lyu, H. F. Ge, M. Yang, X. T. Liu, J. B. Liu, <span class="font-semibold text-gray-900">Y. D. Yu</span>, T. Zhang. 
+                            <a href="#" class="text-primary hover:text-secondary hover:underline transition-colors font-medium block mt-1 mb-1">Ovalbumin and its Maillard reaction products ameliorate dextran sulfate sodium-induced colitis by mitigating the imbalance of gut microbiota and metabolites.</a>
+                            <span class="italic text-gray-600">International Journal of Biological Macromolecules</span>, 2022, 222: 715-724. <span class="text-xs bg-indigo-50 text-indigo-600 border border-indigo-100 px-1.5 py-0.5 rounded ml-1 font-medium">First Corresponding Author</span>
+                        </div>
+                    </div>
+
+                    <!-- Publication 8 -->
+                    <div class="flex gap-3">
+                        <span class="font-bold text-gray-400">[8]</span>
+                        <div>
+                            J. B. Liu, D. K. Cheng, D. J. Zhang, L. Han, Y. M. Gan, T. Zhang, <span class="font-semibold text-gray-900">Y. D. Yu</span>. 
+                            <a href="#" class="text-primary hover:text-secondary hover:underline transition-colors font-medium block mt-1 mb-1">Incorporating ε-Polylysine Hydrochloride, Tea Polyphenols, Nisin, and Ascorbic Acid into Edible Coating Solutions: Effect on Quality and Shelf Life of Marinated Eggs.</a>
+                            <span class="italic text-gray-600">Food and Bioprocess Technology</span>, 2022, 15(12): 2683-2696. <span class="text-xs bg-cyan-50 text-electric border border-cyan-100 px-1.5 py-0.5 rounded ml-1 font-medium">Sole Corresponding Author</span>
+                        </div>
+                    </div>
+
+                    <!-- Publication 9 -->
+                    <div class="flex gap-3">
+                        <span class="font-bold text-gray-400">[9]</span>
+                        <div>
+                            F. Jiang, J. B. Liu, Z. Y. Du, X. T. Liu, X. M. Shang, <span class="font-semibold text-gray-900">Y. D. Yu</span>, T. Zhang. 
+                            <a href="#" class="text-primary hover:text-secondary hover:underline transition-colors font-medium block mt-1 mb-1">Soybean meal peptides regulated membrane phase of giant unilamellar vesicles: A key role for bilayer amphipathic region localization.</a>
+                            <span class="italic text-gray-600">Food Research International</span>, 2022, 162. <span class="text-xs bg-indigo-50 text-indigo-600 border border-indigo-100 px-1.5 py-0.5 rounded ml-1 font-medium">First Corresponding Author</span>
+                        </div>
+                    </div>
+
+                    <!-- Publication 10 -->
+                    <div class="flex gap-3">
+                        <span class="font-bold text-gray-400">[10]</span>
+                        <div>
+                            H. F. Ge, T. Zhang, Y. H. Tang, Y. Zhang, Y. Yu, F. B. Men, J. B. Liu, <span class="font-semibold text-gray-900">Y. D. Yu</span>. 
+                            <a href="#" class="text-primary hover:text-secondary hover:underline transition-colors font-medium block mt-1 mb-1">Computer-Aided Screening and Revealing Action Mechanism of Food-Derived Tripeptides Intervention in Acute Colitis.</a>
+                            <span class="italic text-gray-600">International Journal of Molecular Sciences</span>, 2022, 23(21) 13471. <span class="text-xs bg-cyan-50 text-electric border border-cyan-100 px-1.5 py-0.5 rounded ml-1 font-medium">Sole Corresponding Author</span>
+                        </div>
+                    </div>
+
+                    <!-- Publication 11 -->
+                    <div class="flex gap-3">
+                        <span class="font-bold text-gray-400">[11]</span>
+                        <div>
+                            M. Yang, J. B. Liu, X. H. Yang, S. L. Li, C. Li, B. Q. Liu, S. T. Ma, X. T. Liu, Z. Y. Du, T. Zhang, <span class="font-semibold text-gray-900">Y. D. Yu</span>. 
+                            <a href="#" class="text-primary hover:text-secondary hover:underline transition-colors font-medium block mt-1 mb-1">Effect of glycation degree on the simulated gastrointestinal digestion: A promising formulation for egg white gel with controlled digestibility.</a>
+                            <span class="italic text-gray-600">Food Chemistry</span>, 2021, 349. <span class="text-xs bg-cyan-50 text-electric border border-cyan-100 px-1.5 py-0.5 rounded ml-1 font-medium">Sole Corresponding Author</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Awards & Patents -->
+            <section id="awards" class="bg-white rounded-xl shadow-sm p-8 border border-gray-100">
+                <h2 class="text-2xl font-bold mb-6 section-header">Awards & Patents</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Awards -->
+                    <div>
+                        <h3 class="text-lg font-bold mb-4 text-gray-800 border-b pb-2"><i class="fa-solid fa-trophy text-pop mr-2"></i> Awards & Honors</h3>
+                        <ul class="list-disc list-outside ml-5 space-y-3 text-sm text-gray-600">
+                            <li><span class="font-medium text-gray-800">First Prize, Hainan Provincial Technical Invention Award</span> <br> (Ranked 5th)</li>
+                            <li><span class="font-medium text-gray-800">Second Prize, Hainan Provincial Natural Science Award</span> <br> (Ranked 4th)</li>
+                            <li><span class="font-medium text-gray-800">Second Prize, Jilin Provincial Science and Technology Progress Award</span> <br> (Ranked 4th)</li>
+                            <li><span class="font-medium text-gray-800">Deputy Secretary-General, Asian Egg Association</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Patents -->
+                    <div>
+                        <h3 class="text-lg font-bold mb-4 text-gray-800 border-b pb-2"><i class="fa-solid fa-certificate text-electric mr-2"></i> Patents</h3>
+                        <ul class="list-disc list-outside ml-5 space-y-3 text-sm text-gray-600">
+                            <li><span class="font-medium text-gray-800">A processing method of lysine chelated calcium powder.</span> <br> <span class="text-xs text-gray-400 font-mono">CN201410177629.3</span> (China)</li>
+                            <li><span class="font-medium text-gray-800">A processing method of phenylalanine chelated calcium powder.</span> <br> <span class="text-xs text-gray-400 font-mono">CN201410177654.1</span> (China)</li>
+                            <li><span class="font-medium text-gray-800">Processing technology of convenient antioxidant peptide orange jelly drink.</span> <br> <span class="text-xs text-gray-400 font-mono">CN201210548416.8</span> (China)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 mt-12 py-8 text-center text-sm text-gray-500">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>School of Food Science and Engineering, Hainan University</p>
+            <p class="mt-1">&copy; 2026 Dr. Yiding Yu. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
